@@ -1,1 +1,1 @@
-Welcome to the simple-angular-boilerplate wiki!
+Welcome to the simple-angular-boilerplate wiki! This is a work in progress, as documentation is necessary, it will be added here.
